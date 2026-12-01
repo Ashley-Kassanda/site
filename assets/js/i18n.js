@@ -15,151 +15,151 @@
 
   var STRINGS = {
     "meta.siteTitle": {
-      en: "Your Name — Your Job Title",
-      fr: "Your Name — Votre titre",
-      it: "Your Name — Il tuo titolo",
-      ja: "Your Name — あなたの肩書き",
-      zh: "Your Name — 你的职位"
+      en: "Ashley — Your Job Title",
+      fr: "Ashley — Votre titre",
+      it: "Ashley — Il tuo titolo",
+      ja: "Ashley — あなたの肩書き",
+      zh: "Ashley — 你的职位"
     },
     "meta.title.home": {
-      en: "Your Name — Your Job Title",
-      fr: "Your Name — Votre titre",
-      it: "Your Name — Il tuo titolo",
-      ja: "Your Name — あなたの肩書き",
-      zh: "Your Name — 你的职位"
+      en: "Ashley — Your Job Title",
+      fr: "Ashley — Votre titre",
+      it: "Ashley — Il tuo titolo",
+      ja: "Ashley — あなたの肩書き",
+      zh: "Ashley — 你的职位"
     },
     "meta.title.projects": {
-      en: "Projects — Your Name",
-      fr: "Projets — Your Name",
-      it: "Progetti — Your Name",
-      ja: "プロジェクト — Your Name",
-      zh: "项目 — Your Name"
+      en: "Projects — Ashley",
+      fr: "Projets — Ashley",
+      it: "Progetti — Ashley",
+      ja: "プロジェクト — Ashley",
+      zh: "项目 — Ashley"
     },
     "meta.title.experience": {
-      en: "Experience — Your Name",
-      fr: "Expérience — Your Name",
-      it: "Esperienza — Your Name",
-      ja: "経歴 — Your Name",
-      zh: "经历 — Your Name"
+      en: "Experience — Ashley",
+      fr: "Expérience — Ashley",
+      it: "Esperienza — Ashley",
+      ja: "経歴 — Ashley",
+      zh: "经历 — Ashley"
     },
     "meta.title.resources": {
-      en: "Resources — Your Name",
-      fr: "Ressources — Your Name",
-      it: "Risorse — Your Name",
-      ja: "リソース — Your Name",
-      zh: "资源 — Your Name"
+      en: "Resources — Ashley",
+      fr: "Ressources — Ashley",
+      it: "Risorse — Ashley",
+      ja: "リソース — Ashley",
+      zh: "资源 — Ashley"
     },
     "meta.title.music": {
-      en: "Music — Your Name",
-      fr: "Musique — Your Name",
-      it: "Musica — Your Name",
-      ja: "音楽 — Your Name",
-      zh: "音乐 — Your Name"
+      en: "Music — Ashley",
+      fr: "Musique — Ashley",
+      it: "Musica — Ashley",
+      ja: "音楽 — Ashley",
+      zh: "音乐 — Ashley"
     },
     "meta.title.blog": {
-      en: "Blog — Your Name",
-      fr: "Blog — Your Name",
-      it: "Blog — Your Name",
-      ja: "ブログ — Your Name",
-      zh: "博客 — Your Name"
+      en: "Blog — Ashley",
+      fr: "Blog — Ashley",
+      it: "Blog — Ashley",
+      ja: "ブログ — Ashley",
+      zh: "博客 — Ashley"
     },
     "meta.title.info": {
-      en: "Info — Your Name",
-      fr: "Infos — Your Name",
-      it: "Info — Your Name",
-      ja: "情報 — Your Name",
-      zh: "信息 — Your Name"
+      en: "Info — Ashley",
+      fr: "Infos — Ashley",
+      it: "Info — Ashley",
+      ja: "情報 — Ashley",
+      zh: "信息 — Ashley"
     },
     "meta.title.photography": {
-      en: "Photography — Your Name",
-      fr: "Photographie — Your Name",
-      it: "Fotografia — Your Name",
-      ja: "写真 — Your Name",
-      zh: "摄影 — Your Name"
+      en: "Photography — Ashley",
+      fr: "Photographie — Ashley",
+      it: "Fotografia — Ashley",
+      ja: "写真 — Ashley",
+      zh: "摄影 — Ashley"
     },
     "meta.title.releases": {
-      en: "Release notes — Your Name",
-      fr: "Notes de version — Your Name",
-      it: "Note di rilascio — Your Name",
-      ja: "リリースノート — Your Name",
-      zh: "更新日志 — Your Name"
+      en: "Release notes — Ashley",
+      fr: "Notes de version — Ashley",
+      it: "Note di rilascio — Ashley",
+      ja: "リリースノート — Ashley",
+      zh: "更新日志 — Ashley"
     },
     "meta.title.apps": {
-      en: "Apps — Your Name",
-      fr: "Apps — Your Name",
-      it: "App — Your Name",
-      ja: "アプリ — Your Name",
-      zh: "应用 — Your Name"
+      en: "Apps — Ashley",
+      fr: "Apps — Ashley",
+      it: "App — Ashley",
+      ja: "アプリ — Ashley",
+      zh: "应用 — Ashley"
     },
     "meta.title.settings": {
-      en: "Settings — Your Name",
-      fr: "Réglages — Your Name",
-      it: "Impostazioni — Your Name",
-      ja: "設定 — Your Name",
-      zh: "设置 — Your Name"
+      en: "Settings — Ashley",
+      fr: "Réglages — Ashley",
+      it: "Impostazioni — Ashley",
+      ja: "設定 — Ashley",
+      zh: "设置 — Ashley"
     },
     "meta.title.textbook": {
-      en: "Featured project — Your Name",
-      fr: "Projet phare — Your Name",
-      it: "Progetto in evidenza — Your Name",
-      ja: "注目プロジェクト — Your Name",
-      zh: "精选项目 — Your Name"
+      en: "Featured project — Ashley",
+      fr: "Projet phare — Ashley",
+      it: "Progetto in evidenza — Ashley",
+      ja: "注目プロジェクト — Ashley",
+      zh: "精选项目 — Ashley"
     },
     "meta.description.home": {
-      en: "Your Name is a Your Job Title at Your Company. Add a short, searchable description of who you are and what you do here.",
-      fr: "Your Name est Votre titre chez Votre entreprise. Ajoutez ici une courte description de qui vous êtes et de ce que vous faites.",
-      it: "Your Name è Il tuo titolo presso La tua azienda. Aggiungi qui una breve descrizione di chi sei e di cosa fai.",
-      ja: "Your Name は Your Company の Your Job Title です。ここにあなたの自己紹介を短く書いてください。",
-      zh: "Your Name 是 Your Company 的 Your Job Title。请在此处简要介绍你是谁、做什么。"
+      en: "Ashley is a Your Job Title at Your Company. Add a short, searchable description of who you are and what you do here.",
+      fr: "Ashley est Votre titre chez Votre entreprise. Ajoutez ici une courte description de qui vous êtes et de ce que vous faites.",
+      it: "Ashley è Il tuo titolo presso La tua azienda. Aggiungi qui una breve descrizione di chi sei e di cosa fai.",
+      ja: "Ashley は Your Company の Your Job Title です。ここにあなたの自己紹介を短く書いてください。",
+      zh: "Ashley 是 Your Company 的 Your Job Title。请在此处简要介绍你是谁、做什么。"
     },
     "meta.description.projects": {
-      en: "Personal projects by Your Name.",
-      fr: "Projets personnels de Your Name.",
-      it: "Progetti personali di Your Name.",
-      ja: "Your Name の個人プロジェクト。",
-      zh: "Your Name 的个人项目。"
+      en: "Personal projects by Ashley.",
+      fr: "Projets personnels de Ashley.",
+      it: "Progetti personali di Ashley.",
+      ja: "Ashley の個人プロジェクト。",
+      zh: "Ashley 的个人项目。"
     },
     "meta.description.experience": {
-      en: "Roles and experience of Your Name.",
-      fr: "Parcours et expérience de Your Name.",
-      it: "Ruoli ed esperienza di Your Name.",
-      ja: "Your Name の経歴と職務経験。",
-      zh: "Your Name 的经历与工作背景。"
+      en: "Roles and experience of Ashley.",
+      fr: "Parcours et expérience de Ashley.",
+      it: "Ruoli ed esperienza di Ashley.",
+      ja: "Ashley の経歴と職務経験。",
+      zh: "Ashley 的经历与工作背景。"
     },
     "meta.description.resources": {
-      en: "Notes, cheat sheets and other resources published by Your Name.",
-      fr: "Notes, fiches et autres ressources publiées par Your Name.",
-      it: "Note, schede e altre risorse pubblicate da Your Name.",
-      ja: "Your Name が公開しているノートやチートシートなどのリソース。",
-      zh: "Your Name 发布的笔记、速查表及其他资源。"
+      en: "Notes, cheat sheets and other resources published by Ashley.",
+      fr: "Notes, fiches et autres ressources publiées par Ashley.",
+      it: "Note, schede e altre risorse pubblicate da Ashley.",
+      ja: "Ashley が公開しているノートやチートシートなどのリソース。",
+      zh: "Ashley 发布的笔记、速查表及其他资源。"
     },
     "meta.description.music": {
-      en: "Music by Your Name.",
-      fr: "Musique de Your Name.",
-      it: "Musica di Your Name.",
-      ja: "Your Name の音楽。",
-      zh: "Your Name 的音乐。"
+      en: "Music by Ashley.",
+      fr: "Musique de Ashley.",
+      it: "Musica di Ashley.",
+      ja: "Ashley の音楽。",
+      zh: "Ashley 的音乐。"
     },
     "meta.description.blog": {
-      en: "Writing by Your Name.",
-      fr: "Textes de Your Name.",
-      it: "Scritti di Your Name.",
-      ja: "Your Name の文章。",
-      zh: "Your Name 的写作。"
+      en: "Writing by Ashley.",
+      fr: "Textes de Ashley.",
+      it: "Scritti di Ashley.",
+      ja: "Ashley の文章。",
+      zh: "Ashley 的写作。"
     },
     "meta.description.info": {
-      en: "Social profiles and contact details for Your Name.",
-      fr: "Profils et coordonnées de Your Name.",
-      it: "Profili e contatti di Your Name.",
-      ja: "Your Name のプロフィールと連絡先。",
-      zh: "Your Name 的社交档案与联系方式。"
+      en: "Social profiles and contact details for Ashley.",
+      fr: "Profils et coordonnées de Ashley.",
+      it: "Profili e contatti di Ashley.",
+      ja: "Ashley のプロフィールと連絡先。",
+      zh: "Ashley 的社交档案与联系方式。"
     },
     "meta.description.photography": {
-      en: "Photography by Your Name.",
-      fr: "Photographies de Your Name.",
-      it: "Fotografie di Your Name.",
-      ja: "Your Name の写真。",
-      zh: "Your Name 的摄影作品。"
+      en: "Photography by Ashley.",
+      fr: "Photographies de Ashley.",
+      it: "Fotografie di Ashley.",
+      ja: "Ashley の写真。",
+      zh: "Ashley 的摄影作品。"
     },
     "meta.description.releases": {
       en: "Changelog and release history for this site.",
@@ -169,11 +169,11 @@
       zh: "本网站的更新记录。"
     },
     "meta.description.apps": {
-      en: "Apps and tools built by Your Name.",
-      fr: "Applications et outils créés par Your Name.",
-      it: "App e strumenti creati da Your Name.",
-      ja: "Your Name が作ったアプリとツール。",
-      zh: "Your Name 开发的应用与工具。"
+      en: "Apps and tools built by Ashley.",
+      fr: "Applications et outils créés par Ashley.",
+      it: "App e strumenti creati da Ashley.",
+      ja: "Ashley が作ったアプリとツール。",
+      zh: "Ashley 开发的应用与工具。"
     },
     "meta.description.settings": {
       en: "Site settings.",
@@ -183,18 +183,18 @@
       zh: "网站设置。"
     },
     "meta.description.textbook": {
-      en: "A featured project by Your Name.",
-      fr: "Un projet phare de Your Name.",
-      it: "Un progetto in evidenza di Your Name.",
-      ja: "Your Name の注目プロジェクト。",
-      zh: "Your Name 的精选项目。"
+      en: "A featured project by Ashley.",
+      fr: "Un projet phare de Ashley.",
+      it: "Un progetto in evidenza di Ashley.",
+      ja: "Ashley の注目プロジェクト。",
+      zh: "Ashley 的精选项目。"
     },
     "meta.blogPostTitle": {
-      en: "Blog Post | Your Name",
-      fr: "Article | Your Name",
-      it: "Articolo | Your Name",
-      ja: "ブログ記事 | Your Name",
-      zh: "博客文章 | Your Name"
+      en: "Blog Post | Ashley",
+      fr: "Article | Ashley",
+      it: "Articolo | Ashley",
+      ja: "ブログ記事 | Ashley",
+      zh: "博客文章 | Ashley"
     },
     "nav.home": { en: "introduction", fr: "introduction", it: "introduzione", ja: "紹介", zh: "介绍" },
     "nav.projects": { en: "personal projects", fr: "projets personnels", it: "progetti personali", ja: "個人プロジェクト", zh: "个人项目" },
@@ -360,7 +360,7 @@
     "apps.title": { en: "apps", fr: "apps", it: "app", ja: "アプリ", zh: "应用" },
     "apps.seeAll": { en: "see all apps", fr: "voir toutes les apps", it: "vedi tutte le app", ja: "すべてのアプリを見る", zh: "查看全部应用" },
 
-    "footer.copyright": { en: "© 2026 Your Name. All rights reserved.", fr: "© 2026 Your Name. Tous droits réservés.", it: "© 2026 Your Name. Tutti i diritti riservati.", ja: "© 2026 Your Name. All rights reserved.", zh: "© 2026 Your Name. 保留所有权利。" },
+    "footer.copyright": { en: "© 2026 Ashley. All rights reserved.", fr: "© 2026 Ashley. Tous droits réservés.", it: "© 2026 Ashley. Tutti i diritti riservati.", ja: "© 2026 Ashley. All rights reserved.", zh: "© 2026 Ashley. 保留所有权利。" },
     "footer.perfMode": { en: "performance mode", fr: "mode performance", it: "modalità prestazioni", ja: "パフォーマンスモード", zh: "性能模式" },
     "footer.selectTheme": { en: "select theme", fr: "choisir le thème", it: "seleziona tema", ja: "テーマを選択", zh: "选择主题" },
     "footer.videoBg": {
@@ -420,11 +420,11 @@
     "bp.loadingAria": { en: "Loading post", fr: "Chargement de l'article", it: "Caricamento articolo", ja: "記事を読み込み中", zh: "正在加载文章" },
 
     "error404.eyebrow": {
-      en: "Your Name's Portfolio",
-      fr: "Portfolio de Your Name",
-      it: "Portfolio di Your Name",
-      ja: "Your Name のポートフォリオ",
-      zh: "Your Name 的作品集"
+      en: "Ashley's Portfolio",
+      fr: "Portfolio de Ashley",
+      it: "Portfolio di Ashley",
+      ja: "Ashley のポートフォリオ",
+      zh: "Ashley 的作品集"
     },
     "error404.kicker": { en: "error 404", fr: "erreur 404", it: "errore 404", ja: "エラー 404", zh: "错误 404" },
     "error404.title": { en: "Page Not Found", fr: "Page introuvable", it: "Pagina non trovata", ja: "ページが見つかりません", zh: "页面未找到" },
