@@ -4,3 +4,4 @@ __pycache__/
 .cache/
 app/node_modules/
 app/dist/
+app/.vite/
