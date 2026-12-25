@@ -3528,11 +3528,14 @@ function createChip(text) {
 }
 
 function getLanguageOptions(languageContent) {
-  return Object.keys(languageContent || {});
+  const keys = Object.keys(languageContent || {});
+  // Only English and French are active on the site; any other language
+  // blocks in the markdown are ignored by every switcher.
+  return keys.filter((key) => SUPPORTED_LANGUAGE_PREFS.includes(key));
 }
 
 const LANGUAGE_PREF_KEY = "portfolio-language";
-const SUPPORTED_LANGUAGE_PREFS = ["en", "fr", "it", "ja", "zh"];
+const SUPPORTED_LANGUAGE_PREFS = ["en", "fr"];
 
 const LANGUAGE_NAMES = {
   en: "English",

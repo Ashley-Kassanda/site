@@ -2,7 +2,7 @@
   "use strict";
 
   var LANGUAGE_PREF_KEY = "portfolio-language";
-  var SUPPORTED = ["en", "fr", "it", "ja", "zh"];
+  var SUPPORTED = ["en", "fr"];
   var LOCALES = { en: "en-GB", fr: "fr-FR", it: "it-IT", ja: "ja-JP", zh: "zh-CN" };
   var NAMES = {
     en: "English",
