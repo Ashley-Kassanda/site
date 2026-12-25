@@ -15,15 +15,15 @@
 
   var STRINGS = {
     "meta.siteTitle": {
-      en: "Ashley — Your Job Title",
-      fr: "Ashley — Votre titre",
+      en: "Ashley — Computer Science Student",
+      fr: "Ashley — Étudiant en informatique",
       it: "Ashley — Il tuo titolo",
       ja: "Ashley — あなたの肩書き",
       zh: "Ashley — 你的职位"
     },
     "meta.title.home": {
-      en: "Ashley — Your Job Title",
-      fr: "Ashley — Votre titre",
+      en: "Ashley — Computer Science Student",
+      fr: "Ashley — Étudiant en informatique",
       it: "Ashley — Il tuo titolo",
       ja: "Ashley — あなたの肩書き",
       zh: "Ashley — 你的职位"
@@ -106,8 +106,8 @@
       zh: "精选项目 — Ashley"
     },
     "meta.description.home": {
-      en: "Ashley is a Your Job Title at Your Company. Add a short, searchable description of who you are and what you do here.",
-      fr: "Ashley est Votre titre chez Votre entreprise. Ajoutez ici une courte description de qui vous êtes et de ce que vous faites.",
+      en: "Ashley is a Computer Science student at City St Georges, University of London: Python, Java, MySQL, and a passion for cyber security.",
+      fr: "Ashley est étudiant en informatique à City St Georges, University of London : Python, Java, MySQL, et une passion pour la cybersécurité.",
       it: "Ashley è Il tuo titolo presso La tua azienda. Aggiungi qui una breve descrizione di chi sei e di cosa fai.",
       ja: "Ashley は Your Company の Your Job Title です。ここにあなたの自己紹介を短く書いてください。",
       zh: "Ashley 是 Your Company 的 Your Job Title。请在此处简要介绍你是谁、做什么。"

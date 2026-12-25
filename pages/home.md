@@ -185,11 +185,11 @@ schermo piccolo? [apri le impostazioni]{settings} per regolare bolle, modalità 
 ```language-content hide borderless
 ::en
 ## ☕ About Me {.wow .animated .fadeInUp data-wow-delay="0.05s"}
-*N.B. Replace this note with a fun fact about yourself.* {.about-me-note .wow .animated .fadeIn data-wow-delay="0.15s"}
+*I'm a Computer Science student in London, a programmer, and a native French speaker.* {.about-me-note .wow .animated .fadeIn data-wow-delay="0.15s"}
 
 ::fr
 ## ☕ À propos de moi {.wow .animated .fadeInUp data-wow-delay="0.05s"}
-*N.B. Remplacez cette note par une anecdote sur vous.* {.about-me-note .wow .animated .fadeIn data-wow-delay="0.15s"}
+*Étudiant en informatique à Londres, programmeur, et francophone de naissance.* {.about-me-note .wow .animated .fadeIn data-wow-delay="0.15s"}
 
 ::zh
 ## ☕ 关于我 {lang="zh" .wow .animated .fadeInUp data-wow-delay="0.05s"}
@@ -219,13 +219,13 @@ schermo piccolo? [apri le impostazioni]{settings} per regolare bolle, modalità 
   <img src="assets/images/profile.png" alt="Ashley" width="176" height="176" />
 </figure>
 
-A one-sentence summary of what you do and what you care about. This is the first paragraph visitors read, so make it count. {.wow .animated .fadeIn data-wow-delay="0.35s"}
+I'm Ashley, a **Computer Science student at City St Georges, University of London**. I'm motivated and adaptable, with strong organisational and teamwork skills, experience meeting deadlines and working under pressure, and a real passion for technology and problem-solving. My goal is to grow in **cyber security** — understanding how to reduce and mitigate threats — and to keep improving the code I produce. {.wow .animated .fadeIn data-wow-delay="0.35s"}
 
-🎛️ 💻 At **Your Company**, describe what you built, who it was for, and the measurable result. Use a few bold keywords so the page scans easily. {.wow .animated .fadeIn data-wow-delay="0.45s"}
+🎛️ 💻 On the technical side I'm confident in **Python** and **Java**, use **MySQL** for databases, and I'm AI literate with a good eye for **prompt engineering** and **code debugging**. My projects range from a QR code generator and a password generator to a Java expenses tracker and a playable Space Invaders game built with Python libraries. {.wow .animated .fadeIn data-wow-delay="0.45s"}
 
-💬 🌍 At **Another Company** or **Your University**, add a second highlight: a project, a degree, a role, or a piece of research. {.wow .animated .fadeIn data-wow-delay="0.55s"}
+💬 🌍 Beyond the code: as **Senior Prefect** I delivered assemblies to audiences of around 1,000 people, led weekly meetings, managed the school rewards shop and mentored a student learning to code. A menteeship in the finance and cybersecurity department of an asset management business gave me practical insight into **risk assessment** and **data protection**. {.wow .animated .fadeIn data-wow-delay="0.55s"}
 
-📈 📊 Say what you are interested in next: the kind of roles, collaborations, or problems you want to hear about. {.wow .animated .fadeIn data-wow-delay="0.65s"}
+📈 📊 When I'm not studying I teach beginners the basics of **coding**, and I'm an avid **history** enthusiast — books and documentaries — plus a keen reader of both fiction and non-fiction. I speak **English** and **French**, French being my first language. {.wow .animated .fadeIn data-wow-delay="0.65s"}
 
 Open to new opportunities. Best reached at [hello@example.com](mailto:hello@example.com). {.wow .animated .fadeIn data-wow-delay="0.75s"}
 
@@ -234,13 +234,13 @@ Open to new opportunities. Best reached at [hello@example.com](mailto:hello@exam
   <img src="assets/images/profile.png" alt="Ashley" width="176" height="176" />
 </figure>
 
-Une phrase qui résume ce que vous faites et ce qui vous tient à cœur. C'est le premier paragraphe que les visiteurs lisent : soignez-le. {.wow .animated .fadeIn data-wow-delay="0.35s"}
+Je m'appelle Ashley, étudiant en **informatique à City St Georges, University of London**. Motivé et adaptable, j'ai un bon sens de l'organisation et du travail en équipe, l'habitude de respecter les délais et de travailler sous pression, et une vraie passion pour la technologie et la résolution de problèmes. Mon objectif : approfondir la **cybersécurité** — comprendre comment réduire et atténuer les menaces — et continuer à améliorer le code que je produis. {.wow .animated .fadeIn data-wow-delay="0.35s"}
 
-🎛️ 💻 Chez **Votre entreprise**, décrivez ce que vous avez construit, pour qui, et le résultat mesurable. Quelques mots en gras facilitent la lecture. {.wow .animated .fadeIn data-wow-delay="0.45s"}
+🎛️ 💻 Côté technique, je programme en **Python** et **Java**, j'utilise **MySQL** pour les bases de données, et je suis à l'aise avec l'IA, l'**ingénierie de prompts** et le **débogage**. Mes projets vont d'un générateur de QR code et d'un générateur de mots de passe à un gestionnaire de dépenses en Java et un Space Invaders jouable en Python. {.wow .animated .fadeIn data-wow-delay="0.45s"}
 
-💬 🌍 Chez **Une autre entreprise** ou à **Votre université**, ajoutez un deuxième point fort : un projet, un diplôme, un poste ou une recherche. {.wow .animated .fadeIn data-wow-delay="0.55s"}
+💬 🌍 Au-delà du code : en tant que **Senior Prefect**, j'ai animé des assemblées devant environ 1 000 personnes, dirigé des réunions hebdomadaires, géré la boutique de récompenses de l'école et mentoré un étudiant apprenant à coder. Un stage d'observation dans les départements finance et cybersécurité d'une société de gestion d'actifs m'a donné une pratique concrète de l'**évaluation des risques** et de la **protection des données**. {.wow .animated .fadeIn data-wow-delay="0.55s"}
 
-📈 📊 Dites ce qui vous intéresse ensuite : les types de postes, de collaborations ou de problèmes dont vous voulez entendre parler. {.wow .animated .fadeIn data-wow-delay="0.65s"}
+📈 📊 En dehors des études, j'initie des débutants aux bases de la **programmation**, je suis un passionné d'**histoire** — livres et documentaires — et un lecteur assidu de fiction et de non-fiction. Je parle **français**, ma langue maternelle, et **anglais**. {.wow .animated .fadeIn data-wow-delay="0.65s"}
 
 Ouvert à de nouvelles opportunités. Joignable à [hello@example.com](mailto:hello@example.com). {.wow .animated .fadeIn data-wow-delay="0.75s"}
 
